@@ -1,0 +1,4 @@
+sreamlit
+deep translator 
+gtts
+pandas
